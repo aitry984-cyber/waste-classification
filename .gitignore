@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data (download with src/download_data.py) - split CSVs ARE tracked
+data/raw/
+*.zip
+
+# Large / temporary artefacts
+models/*.pt
+!models/resnet18_finetune.pt
+!models/baseline_cnn.pt
+results/run_all.log
+.DS_Store
