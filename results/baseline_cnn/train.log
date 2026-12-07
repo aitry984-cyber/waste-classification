@@ -1,0 +1,19 @@
+01:37:41 | INFO | Experiment baseline_cnn | model=baseline_cnn | device=mps | params=1,174,758 (trainable 1,174,758)
+01:37:41 | INFO | Train/val/test sizes: 1764/378/379
+01:38:13 | INFO | Ep 01/15 | train loss 1.684 acc 0.326 | val loss 1.401 acc 0.407 F1 0.390 | lr 1.0e-03 | 32s  *best*
+01:38:36 | INFO | Ep 02/15 | train loss 1.610 acc 0.378 | val loss 1.370 acc 0.410 F1 0.366 | lr 9.9e-04 | 23s
+01:38:58 | INFO | Ep 03/15 | train loss 1.583 acc 0.405 | val loss 1.258 acc 0.492 F1 0.441 | lr 9.6e-04 | 22s  *best*
+01:39:20 | INFO | Ep 04/15 | train loss 1.548 acc 0.444 | val loss 1.296 acc 0.452 F1 0.425 | lr 9.0e-04 | 22s
+01:39:43 | INFO | Ep 05/15 | train loss 1.531 acc 0.431 | val loss 1.313 acc 0.444 F1 0.450 | lr 8.3e-04 | 22s  *best*
+01:40:05 | INFO | Ep 06/15 | train loss 1.496 acc 0.458 | val loss 1.224 acc 0.519 F1 0.520 | lr 7.5e-04 | 22s  *best*
+01:40:27 | INFO | Ep 07/15 | train loss 1.467 acc 0.471 | val loss 1.180 acc 0.529 F1 0.534 | lr 6.5e-04 | 22s  *best*
+01:40:49 | INFO | Ep 08/15 | train loss 1.432 acc 0.504 | val loss 1.245 acc 0.476 F1 0.485 | lr 5.5e-04 | 22s
+01:41:11 | INFO | Ep 09/15 | train loss 1.444 acc 0.490 | val loss 1.238 acc 0.497 F1 0.516 | lr 4.5e-04 | 22s
+01:41:33 | INFO | Ep 10/15 | train loss 1.407 acc 0.512 | val loss 1.115 acc 0.571 F1 0.566 | lr 3.5e-04 | 22s  *best*
+01:41:56 | INFO | Ep 11/15 | train loss 1.383 acc 0.532 | val loss 1.059 acc 0.569 F1 0.560 | lr 2.5e-04 | 23s
+01:42:18 | INFO | Ep 12/15 | train loss 1.369 acc 0.552 | val loss 1.114 acc 0.542 F1 0.544 | lr 1.7e-04 | 22s
+01:42:40 | INFO | Ep 13/15 | train loss 1.334 acc 0.569 | val loss 1.053 acc 0.603 F1 0.600 | lr 9.5e-05 | 22s  *best*
+01:43:03 | INFO | Ep 14/15 | train loss 1.317 acc 0.567 | val loss 1.007 acc 0.595 F1 0.589 | lr 4.3e-05 | 22s
+01:43:25 | INFO | Ep 15/15 | train loss 1.324 acc 0.577 | val loss 1.032 acc 0.590 F1 0.585 | lr 1.1e-05 | 22s
+01:43:25 | INFO | Training finished in 5.7 min. Best val macro-F1 0.6005 at epoch 13.
+01:43:28 | INFO | TEST | acc 0.6201 | macro-P 0.6464 | macro-R 0.6441 | macro-F1 0.6093

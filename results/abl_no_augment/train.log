@@ -1,0 +1,17 @@
+01:48:16 | INFO | Experiment abl_no_augment | model=resnet18 | device=mps | params=11,179,590 (trainable 11,179,590)
+01:48:16 | INFO | Train/val/test sizes: 1764/378/379
+01:48:37 | INFO | Ep 01/15 | train loss 1.127 acc 0.695 | val loss 0.759 acc 0.704 F1 0.676 | lr 3.0e-04 | 21s  *best*
+01:48:54 | INFO | Ep 02/15 | train loss 0.720 acc 0.921 | val loss 0.437 acc 0.876 F1 0.873 | lr 3.0e-04 | 17s  *best*
+01:49:11 | INFO | Ep 03/15 | train loss 0.610 acc 0.978 | val loss 0.463 acc 0.862 F1 0.845 | lr 2.9e-04 | 17s
+01:49:28 | INFO | Ep 04/15 | train loss 0.574 acc 0.990 | val loss 0.399 acc 0.902 F1 0.895 | lr 2.7e-04 | 17s  *best*
+01:49:44 | INFO | Ep 05/15 | train loss 0.571 acc 0.995 | val loss 0.391 acc 0.913 F1 0.912 | lr 2.5e-04 | 17s  *best*
+01:50:01 | INFO | Ep 06/15 | train loss 0.548 acc 1.000 | val loss 0.409 acc 0.894 F1 0.887 | lr 2.3e-04 | 17s
+01:50:18 | INFO | Ep 07/15 | train loss 0.543 acc 0.998 | val loss 0.382 acc 0.926 F1 0.923 | lr 2.0e-04 | 17s  *best*
+01:50:34 | INFO | Ep 08/15 | train loss 0.545 acc 0.998 | val loss 0.394 acc 0.915 F1 0.911 | lr 1.7e-04 | 17s
+01:50:51 | INFO | Ep 09/15 | train loss 0.537 acc 1.000 | val loss 0.395 acc 0.915 F1 0.914 | lr 1.3e-04 | 17s
+01:51:08 | INFO | Ep 10/15 | train loss 0.533 acc 0.999 | val loss 0.385 acc 0.921 F1 0.919 | lr 1.0e-04 | 17s
+01:51:24 | INFO | Ep 11/15 | train loss 0.530 acc 1.000 | val loss 0.390 acc 0.918 F1 0.915 | lr 7.5e-05 | 17s
+01:51:41 | INFO | Ep 12/15 | train loss 0.532 acc 0.999 | val loss 0.376 acc 0.913 F1 0.905 | lr 5.0e-05 | 17s
+01:51:41 | INFO | Early stopping: no val F1 improvement for 5 epochs.
+01:51:41 | INFO | Training finished in 3.4 min. Best val macro-F1 0.9233 at epoch 7.
+01:51:44 | INFO | TEST | acc 0.9208 | macro-P 0.9173 | macro-R 0.9115 | macro-F1 0.9138

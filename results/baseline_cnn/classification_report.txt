@@ -1,0 +1,12 @@
+              precision    recall  f1-score   support
+
+   cardboard     0.9130    0.6885    0.7850        61
+       glass     0.6349    0.5333    0.5797        75
+       metal     0.5625    0.5806    0.5714        62
+       paper     0.8689    0.5955    0.7067        89
+     plastic     0.6857    0.6667    0.6761        72
+       trash     0.2133    0.8000    0.3368        20
+
+    accuracy                         0.6201       379
+   macro avg     0.6464    0.6441    0.6093       379
+weighted avg     0.7102    0.6201    0.6467       379

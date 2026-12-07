@@ -1,0 +1,58 @@
+{
+  "images_found": 2527,
+  "duplicate_groups_removed": [
+    [
+      "glass/glass115.jpg",
+      "metal/metal91.jpg"
+    ],
+    [
+      "glass/glass176.jpg",
+      "plastic/plastic152.jpg"
+    ],
+    [
+      "glass/glass389.jpg",
+      "plastic/plastic332.jpg"
+    ]
+  ],
+  "images_after_cleaning": 2521,
+  "per_class": {
+    "all": {
+      "cardboard": 403,
+      "glass": 498,
+      "metal": 409,
+      "paper": 594,
+      "plastic": 480,
+      "trash": 137
+    },
+    "train": {
+      "paper": 416,
+      "cardboard": 282,
+      "glass": 348,
+      "plastic": 336,
+      "trash": 96,
+      "metal": 286
+    },
+    "val": {
+      "paper": 89,
+      "glass": 75,
+      "plastic": 72,
+      "cardboard": 60,
+      "metal": 61,
+      "trash": 21
+    },
+    "test": {
+      "metal": 62,
+      "plastic": 72,
+      "cardboard": 61,
+      "glass": 75,
+      "paper": 89,
+      "trash": 20
+    }
+  },
+  "sizes": {
+    "train": 1764,
+    "val": 378,
+    "test": 379
+  },
+  "seed": 42
+}

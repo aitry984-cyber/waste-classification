@@ -1,0 +1,19 @@
+02:02:42 | INFO | Experiment abl_baseline_no_augment | model=baseline_cnn | device=mps | params=1,174,758 (trainable 1,174,758)
+02:02:42 | INFO | Train/val/test sizes: 1764/378/379
+02:03:07 | INFO | Ep 01/15 | train loss 1.553 acc 0.426 | val loss 1.358 acc 0.447 F1 0.422 | lr 1.0e-03 | 25s  *best*
+02:03:28 | INFO | Ep 02/15 | train loss 1.479 acc 0.486 | val loss 1.299 acc 0.492 F1 0.480 | lr 9.9e-04 | 21s  *best*
+02:03:49 | INFO | Ep 03/15 | train loss 1.396 acc 0.549 | val loss 1.374 acc 0.466 F1 0.409 | lr 9.6e-04 | 21s
+02:04:10 | INFO | Ep 04/15 | train loss 1.356 acc 0.572 | val loss 1.190 acc 0.548 F1 0.561 | lr 9.0e-04 | 21s  *best*
+02:04:31 | INFO | Ep 05/15 | train loss 1.268 acc 0.625 | val loss 1.187 acc 0.521 F1 0.515 | lr 8.3e-04 | 21s
+02:04:52 | INFO | Ep 06/15 | train loss 1.246 acc 0.632 | val loss 1.262 acc 0.529 F1 0.524 | lr 7.5e-04 | 21s
+02:05:13 | INFO | Ep 07/15 | train loss 1.208 acc 0.650 | val loss 1.071 acc 0.614 F1 0.606 | lr 6.5e-04 | 21s  *best*
+02:05:34 | INFO | Ep 08/15 | train loss 1.152 acc 0.680 | val loss 1.146 acc 0.601 F1 0.567 | lr 5.5e-04 | 21s
+02:05:55 | INFO | Ep 09/15 | train loss 1.133 acc 0.691 | val loss 1.059 acc 0.622 F1 0.612 | lr 4.5e-04 | 21s  *best*
+02:06:16 | INFO | Ep 10/15 | train loss 1.098 acc 0.718 | val loss 0.826 acc 0.738 F1 0.720 | lr 3.5e-04 | 21s  *best*
+02:06:37 | INFO | Ep 11/15 | train loss 1.041 acc 0.749 | val loss 0.968 acc 0.653 F1 0.639 | lr 2.5e-04 | 21s
+02:06:58 | INFO | Ep 12/15 | train loss 1.045 acc 0.752 | val loss 0.927 acc 0.688 F1 0.679 | lr 1.7e-04 | 21s
+02:07:20 | INFO | Ep 13/15 | train loss 1.007 acc 0.754 | val loss 0.798 acc 0.741 F1 0.729 | lr 9.5e-05 | 21s  *best*
+02:07:42 | INFO | Ep 14/15 | train loss 0.969 acc 0.786 | val loss 0.746 acc 0.767 F1 0.751 | lr 4.3e-05 | 22s  *best*
+02:08:04 | INFO | Ep 15/15 | train loss 0.967 acc 0.791 | val loss 0.767 acc 0.749 F1 0.729 | lr 1.1e-05 | 22s
+02:08:04 | INFO | Training finished in 5.4 min. Best val macro-F1 0.7509 at epoch 14.
+02:08:07 | INFO | TEST | acc 0.7520 | macro-P 0.7323 | macro-R 0.7526 | macro-F1 0.7329

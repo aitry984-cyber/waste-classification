@@ -1,0 +1,19 @@
+01:58:10 | INFO | Experiment abl_no_class_weights | model=resnet18 | device=mps | params=11,179,590 (trainable 11,179,590)
+01:58:10 | INFO | Train/val/test sizes: 1764/378/379
+01:58:32 | INFO | Ep 01/15 | train loss 1.186 acc 0.649 | val loss 0.746 acc 0.749 F1 0.711 | lr 3.0e-04 | 22s  *best*
+01:58:49 | INFO | Ep 02/15 | train loss 0.952 acc 0.756 | val loss 0.631 acc 0.770 F1 0.753 | lr 3.0e-04 | 17s  *best*
+01:59:06 | INFO | Ep 03/15 | train loss 0.837 acc 0.809 | val loss 0.525 acc 0.807 F1 0.798 | lr 2.9e-04 | 17s  *best*
+01:59:24 | INFO | Ep 04/15 | train loss 0.746 acc 0.853 | val loss 0.447 acc 0.831 F1 0.828 | lr 2.7e-04 | 17s  *best*
+01:59:41 | INFO | Ep 05/15 | train loss 0.730 acc 0.871 | val loss 0.421 acc 0.862 F1 0.856 | lr 2.5e-04 | 18s  *best*
+01:59:59 | INFO | Ep 06/15 | train loss 0.672 acc 0.897 | val loss 0.488 acc 0.860 F1 0.844 | lr 2.3e-04 | 17s
+02:00:16 | INFO | Ep 07/15 | train loss 0.687 acc 0.887 | val loss 0.464 acc 0.839 F1 0.823 | lr 2.0e-04 | 17s
+02:00:33 | INFO | Ep 08/15 | train loss 0.621 acc 0.931 | val loss 0.393 acc 0.876 F1 0.863 | lr 1.7e-04 | 17s  *best*
+02:00:51 | INFO | Ep 09/15 | train loss 0.594 acc 0.942 | val loss 0.390 acc 0.881 F1 0.863 | lr 1.3e-04 | 17s
+02:01:08 | INFO | Ep 10/15 | train loss 0.561 acc 0.962 | val loss 0.338 acc 0.892 F1 0.886 | lr 1.0e-04 | 17s  *best*
+02:01:26 | INFO | Ep 11/15 | train loss 0.543 acc 0.964 | val loss 0.359 acc 0.886 F1 0.879 | lr 7.5e-05 | 17s
+02:01:43 | INFO | Ep 12/15 | train loss 0.544 acc 0.964 | val loss 0.326 acc 0.915 F1 0.902 | lr 5.0e-05 | 17s  *best*
+02:02:00 | INFO | Ep 13/15 | train loss 0.526 acc 0.973 | val loss 0.332 acc 0.905 F1 0.894 | lr 2.9e-05 | 17s
+02:02:18 | INFO | Ep 14/15 | train loss 0.514 acc 0.982 | val loss 0.329 acc 0.905 F1 0.892 | lr 1.3e-05 | 17s
+02:02:35 | INFO | Ep 15/15 | train loss 0.516 acc 0.978 | val loss 0.326 acc 0.907 F1 0.891 | lr 3.3e-06 | 17s
+02:02:35 | INFO | Training finished in 4.4 min. Best val macro-F1 0.9020 at epoch 12.
+02:02:38 | INFO | TEST | acc 0.9235 | macro-P 0.9317 | macro-R 0.9046 | macro-F1 0.9157
